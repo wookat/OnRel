@@ -1,0 +1,29 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+src/*.egg-info/
+
+# Datasets, checkpoints, and experiment outputs
+data/
+outputs/
+results*/
+figs_out/
+*.pt
+*.pth
+*.ckpt
+
+# Environments & OS
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
