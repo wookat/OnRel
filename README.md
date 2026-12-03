@@ -4,7 +4,7 @@ Official PyTorch implementation for the **AAAI-27 Main Technical Track** paper:
 
 > **Anchor Then Repair: Online Reliability Control for Forecasting with Unreliable Exogenous Covariates**  
 > Ming Peng, Renhai Xu\*, Yun Peng, Aiwen Jiang, Bin He, Quanan Qiu, Chengwan Yang  
-> *School of Artificial Intelligence, Jiangxi Normal University, Nanchang 330022, China*  
+> *School of Artificial Intelligence, Jiangxi Normal University, China*  
 > (`wookat@jxnu.edu.cn`, \*Corresponding author: `xurenhai@jxnu.edu.cn`)
 
 - **Extended Paper + Technical Appendix (A1–A28)**: [`docs/OnRel_AAAI27_Extended.pdf`](docs/OnRel_AAAI27_Extended.pdf)
