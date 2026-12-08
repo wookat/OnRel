@@ -13,10 +13,10 @@ dist/
 src/*.egg-info/
 
 # Datasets, checkpoints, and experiment outputs
-data/
-outputs/
-results*/
-figs_out/
+/data/
+/outputs/
+/results*/
+/figs_out/
 *.pt
 *.pth
 *.ckpt
