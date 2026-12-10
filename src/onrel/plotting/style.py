@@ -21,21 +21,23 @@ OKABE_ITO_PALETTE: dict[str, str] = {
 
 
 def apply_publication_style(use_agg: bool = True) -> None:
-    """Configure Matplotlib rcParams for crisp AAAI camera-ready vector figures."""
+    """Configure Matplotlib rcParams for crisp AAAI camera-ready vector figures (>=7.5 pt)."""
     if use_agg:
         matplotlib.use("Agg")
     plt.rcParams.update({
-        "font.size": 8,
-        "axes.labelsize": 8,
-        "axes.titlesize": 8,
-        "xtick.labelsize": 7,
-        "ytick.labelsize": 7,
-        "legend.fontsize": 7,
+        "font.family": "sans-serif",
+        "font.sans-serif": ["Arial", "Liberation Sans", "DejaVu Sans"],
+        "font.size": 8.0,
+        "axes.labelsize": 8.5,
+        "axes.titlesize": 8.5,
+        "xtick.labelsize": 8.0,
+        "ytick.labelsize": 8.0,
+        "legend.fontsize": 7.6,
         "pdf.fonttype": 42,
         "ps.fonttype": 42,
-        "axes.linewidth": 0.6,
+        "axes.linewidth": 0.75,
         "axes.spines.top": False,
         "axes.spines.right": False,
-        "xtick.major.width": 0.6,
-        "ytick.major.width": 0.6,
+        "xtick.major.width": 0.75,
+        "ytick.major.width": 0.75,
     })
